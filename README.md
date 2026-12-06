@@ -135,7 +135,7 @@ cp backend/.env.example backend/.env
 cp frontend/.env.example frontend/.env.local
 ```
 
-Ensure `backend/.env` contains the Arkiv Rabdi Testnet configuration:
+Ensure `backend/.env` contains the Arkiv Testnet configuration:
 ```env
 # Arkiv DB-Chain Integration (Rabdi Testnet)
 ARKIV_RPC_URL=https://rpc.rabdi.db-chain.testnet.arkiv.network
