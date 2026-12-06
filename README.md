@@ -9,7 +9,7 @@ FairDrop is a decentralized, bot-proof event ticketing protocol designed to prev
 
 ## 🏛️ Arkiv DB-Chain Integration (Rabdi Testnet)
 
-Arkiv is not merely a transaction log in FairDrop—it serves as the **active, queryable Web3 data layer** powering public event discovery, ticket tier listings, remaining inventory counts, and public allocation receipts.
+Arkiv is not merely a transaction log in FairDrop—it serves as the **active, queryable Web3 data layer** powering public event discovery, ticket tier listings,remaining inventory counts,and public allocation receipts.
 
 ### 🌐 Network Details
 
@@ -189,3 +189,4 @@ npm run build
 
 - **License**: MIT Open Source License ([LICENSE](./LICENSE)).
 - **AI Usage**: All AI assistance, engineering prompts, and human verification steps are transparently disclosed in [`docs/AI_USAGE.md`](./docs/AI_USAGE.md) in compliance with ETHGlobal hackathon rules.
+
