@@ -161,7 +161,7 @@ npm run dev
 1. Navigate to `http://localhost:3000`.
 2. Notice the **Rabdi Testnet • Chain ID 7794095** live badge in the event discovery section.
 3. Filter events by category (`Conference`, `Hackathon`, `Festival`) to see Arkiv queries in action.
-4. Click on an event (e.g., **ETHGlobal Mumbai 2026**) to open the modal.
+4. Click on an event (e.g., **ETHGlobal Mumbai 2026**) to open the model .
 5. Inspect the live Arkiv entity key (`0xarkiv_...`), verified ticket tiers, and click **"Audit Event Entity on Arkiv Explorer"**.
 6. Connect a genuine Web3 wallet (MetaMask, Coinbase Wallet, Rainbow).
 7. Verify humanity with World ID.
